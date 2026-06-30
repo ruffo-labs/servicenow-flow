@@ -1,0 +1,6 @@
+{
+  "scope": "global",
+  "scopeId": "441a86e56ba647e4b9e8f01e3cbf40d9",
+  "name": "Alpar Flows",
+  "tsconfigPath": "./src/server/tsconfig.json"
+}
